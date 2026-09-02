@@ -17,7 +17,7 @@ const app = express();
 app.use(cors({
   origin: [
     'http://localhost:3000',
-    /\.vercel\.app$/
+    'https://queuelesscampus27-ouuni5neb-pavanteja077s-projects.vercel.app'
   ],
   credentials: true
 }));
@@ -30,7 +30,7 @@ const io = new Server(server, {
   cors: {
     origin: [
       'http://localhost:3000',
-      /\.vercel\.app$/
+      'https://queuelesscampus27-ouuni5neb-pavanteja077s-projects.vercel.app'
     ],
     methods: ['GET', 'POST', 'PATCH', 'DELETE']
   }
