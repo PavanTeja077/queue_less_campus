@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 import { api } from '../store/authStore';
 
-const SOCKET_URL = 'http://localhost:5000';
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5000';
 
 const StaffDashboard = () => {
   const { user } = useAuthStore();
